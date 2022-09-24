@@ -1,1 +1,1 @@
-Quickstart
+[Quickstart](https://github.com/hiforce/lattice/wiki/Quickstart-Guide)
