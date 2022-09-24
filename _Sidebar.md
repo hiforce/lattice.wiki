@@ -1,1 +1,2 @@
-[Quickstart](https://github.com/hiforce/lattice/wiki/Quickstart-Guide)
+Getting Started
+* [Quickstart Guide](https://github.com/hiforce/lattice/wiki/Quickstart-Guide)
