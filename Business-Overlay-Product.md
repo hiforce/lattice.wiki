@@ -172,6 +172,10 @@ We can see that when the "GroupBuyProduct" takes effect, the extension point of 
 The sample code can be obtained by visiting: https://github.com/hiforce/lattice-sample/tree/main/lattice-overlay-product
 
 
+***
+
+中文版：https://www.ryu.xin/2022/09/24/lattice-overlay-product/
+
 
 
 
