@@ -48,6 +48,7 @@ The extension point is identified with the @Extension annotation, and is assigne
 # Step 2: Define the "OrderLine Price Management" ability
 
 ```java
+@Ability(name = "OrderLine's Price Ability")
 public class OrderLinePriceAbility extends BaseLatticeAbility<OrderLinePriceExt> {
 
     public OrderLinePriceAbility(OrderLine bizObject) {
