@@ -157,3 +157,7 @@ The console print result of running org.hiforce.lattice.sample.LatticeQuickStart
 # Sample code URL
 
 The sample code can be obtained by visiting: https://github.com/hiforce/lattice-sample/tree/main/lattice-quick-start
+
+***
+中文版：https://www.ryu.xin/2022/09/23/lattice-quickstart-guide/
+
