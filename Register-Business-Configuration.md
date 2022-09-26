@@ -1,6 +1,6 @@
 # Background
 
-In the previous Lattice - [Business Overlay Product](https://github.com/hiforce/lattice/wiki/Business-Overlay-Product), we enabled the simple mode. And in starting Lattice, we have the following code:
+In the previous [Business Overlay Product](https://github.com/hiforce/lattice/wiki/Business-Overlay-Product), we enabled the simple mode. And in starting Lattice, we have the following code:
 
 ```java
     public static void main(String[] args) {
