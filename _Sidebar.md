@@ -4,3 +4,4 @@ Getting Started
 
 Key Features
 * [Business Overlay Product](https://github.com/hiforce/lattice/wiki/Business-Overlay-Product)
+* [Register Business Configuration](https://github.com/hiforce/lattice/wiki/Register-Business-Configuration)
