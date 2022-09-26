@@ -8,4 +8,4 @@ Key Features
 * [Load Local Configuration](https://github.com/hiforce/lattice/wiki/Load-Local-Configuration)
 
 Key Concepts
-* [Ability](#)
+* [Ability](https://github.com/hiforce/lattice/wiki/Key-Concept---Ability)
