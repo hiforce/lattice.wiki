@@ -14,3 +14,9 @@ The main ideas of Lattice's architecture design are:
 * [Business Overlay Product](https://github.com/hiforce/lattice/wiki/Business-Overlay-Product)
 * [Register Business Configuration](https://github.com/hiforce/lattice/wiki/Register-Business-Configuration)
 * [Load Local Configuration](https://github.com/hiforce/lattice/wiki/Load-Local-Configuration)
+
+# Key Concepts
+
+* [Ability](https://github.com/hiforce/lattice/wiki/Key-Concept--%E2%80%94%E2%80%94-Ability)
+
+
