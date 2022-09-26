@@ -110,7 +110,7 @@ public class BusinessBExt extends BlankOrderLinePriceExt {
 }
 ```
 
-# Step 4: Start Lattice and execute the extension point
+# Step 4: Start Lattice and invoke the extension point
 
 ```java
 public class LatticeQuickStart {
