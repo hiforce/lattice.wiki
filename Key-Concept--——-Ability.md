@@ -42,7 +42,7 @@ The capabilities of the hand and its behavior just mentioned are both native and
 
 Sometimes, you can be really good at something. For example, you can sing well, dance well, and play table tennis well. However, in the programmer's world, you said, everyone may not care and remember. But if you don't say it, you are very likely to lose a good opportunity to sing with the goddess.
 
-> **So, capabilities must be presentable, at least for a specific scene/view**
+> **So, abilities must be presentable, at least for a specific scene/view**
 
 If you can understand the above concept, then look back at the definition of capability interface in Lattice.
 
