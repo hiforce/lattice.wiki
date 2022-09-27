@@ -28,13 +28,13 @@ For example, when we talk about the ability carrier of "people", we will say:
 
 If we further subdivide, the human carrier is composed of head, trunk, limbs, menstrual blood, veins and various internal organs. These different components can also be used as a carrier to provide some more subdivided and specific capabilities. For example, the carrier of the hand, although he does not have the ability to reproduce offspring. But the ability of the hand is: the ability to bend, the ability to carry weight. The behavior of bending the hand includes bending the wrist and bending the fingers, and the weight-bearing behavior of the hand can include weight-bearing in the palm and fingers. Although the ability of the hand and its behavior are very limited, they can work together to complete push-ups, and finally support and realize the realization of the more important ability of human reproduction.
 
-> **So, capabilities are aggregatable**
+> **So, abilities are aggregatable**
 
 When it comes to the behavior of the ability, the behavior should be extensible, and the extended behavior can do more things that could not be done before. Such as the act of scratching. In fact, it is quite simple. The basic tickling action is to scratch with your hands, and you can scratch where you can. But what if you can't catch it? You have at least two options:
 1. Change the behavior, use "rub" instead, find a place to rub hard on the itching..
 2. I still use the behavior of "scratching", but I have to expand my hand and use "don't ask for help" to complete the "scratch" on the itching.
 
-> **So, the behavior of capabilities is extensible**
+> **So, the behavior of abilities is extensible**
 
 The capabilities of the hand and its behavior just mentioned are both native and innate. However, we can add some abilities that we do not have by adding plug-ins to people. For example, by equipping the eyes with night vision glasses, a person can have night vision behavior like a cat. The carrier of night vision glasses is the eyes, which expands the behavior of seeing, so that people have the ability of night vision.
 
@@ -46,7 +46,7 @@ Sometimes, you can be really good at something. For example, you can sing well, 
 
 If you can understand the above concept, then look back at the definition of capability interface in Lattice.
 
-In Lattice, we define the capability interface IAbility:
+In Lattice, we define the ability interface IAbility:
 
 ```java
 public interface IAbility<BusinessExt extends IBusinessExt> {
