@@ -120,7 +120,7 @@ Another method is reduceExecute() to invoke custom implementation of the behavio
 * What is taken out for the eye carrier is the basic implementation of NormalEyeExtension, then the basic viewing behavior can be completed.
 * The enhanced version EnhancedEyeExtension is taken out for the eye carrier, then the night vision behavior can be completed.
 
-关于如何具体定义一个能力的样例，可以参考 [Quickstart Quide](https://github.com/hiforce/lattice/wiki/Quickstart-Guide)
+For an example of how to specifically define a ability, you can refer to: [Quickstart Quide](https://github.com/hiforce/lattice/wiki/Quickstart-Guide)
 
 ***
 中文版：https://www.ryu.xin/2021/08/25/lattice-concept-ability/
