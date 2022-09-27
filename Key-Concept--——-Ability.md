@@ -108,7 +108,7 @@ public interface IAbility<BusinessExt extends IBusinessExt> {
 }
 ```
 
-There are two key methods in the Iability capability, one is supportChecking. It is used to check whether this ability is supported for a specific carrier under a specific business constraint (AbilityContext)? Simple analogy:
+There are two key methods in the IAbility, one is supportChecking. It is used to check whether this ability is supported for a specific carrier under a specific business constraint (AbilityContext)? Simple analogy:
 
 * Look" this behavior, ask the "hand" for the carrier, and you should get a result of false
 * "Look" behavior to ask "eyes", should get the result of true
