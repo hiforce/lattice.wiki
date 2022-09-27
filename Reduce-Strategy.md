@@ -32,7 +32,7 @@ In the article [Key Concepts - Ability](https://github.com/hiforce/lattice/wiki/
 
 In org.hiforce.lattice.runtime.ability.reduce.Reducers we provide the following Reduce strategies:
 
-* none: No need to do reduce processing, this strategy is often used when the returned result is a collection, and does not need to deal with null values in the collection
+* None: No need to do reduce processing, this strategy is often used when the returned result is a collection, and does not need to deal with null values in the collection
 * FirstOf: The first hit is the return policy. When there are multiple implementations of an extension point, the strategy will return the first result that hits a specific condition
 * AllMatch: The return value is of type Boolean, which determines that all implementations of the extension point meet certain conditions
 * AnyMatch: The return value is of type Boolean, and it is enough to determine whether any one of all implementations of the extension point satisfies a specific condition
