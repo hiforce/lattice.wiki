@@ -83,3 +83,6 @@ Therefore, for the superposition of vertical business and horizontal business, w
 
 For an introduction to the types of reduce patterns that conflict with business rules after business overlay, see: [Reduce Strategy](https://github.com/hiforce/lattice/wiki/Reduce-Strategy)
 
+***
+中文版：https://www.ryu.xin/2021/08/20/lattice-concept-business/
+
