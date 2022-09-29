@@ -15,6 +15,7 @@ The main ideas of Lattice's architecture design are:
 * [Register Business Configuration](https://github.com/hiforce/lattice/wiki/Register-Business-Configuration)
 * [Load Local Configuration](https://github.com/hiforce/lattice/wiki/Load-Local-Configuration)
 * [Reduce Strategy](https://github.com/hiforce/lattice/wiki/Reduce-Strategy)
+* [UseCase Precipitation and Reuse](https://github.com/hiforce/lattice/wiki/UseCase-Precipitation-and-Reuse)
 
 # Key Concepts
 
