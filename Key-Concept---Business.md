@@ -16,7 +16,7 @@ Here are some examples of business units:
 
 When a company is designing its organizational structure, it generally designs two types of business units: profit centers and cost centers. The former is more (note: not only) to consider how to obtain profits through business model innovation, market preemption, and industrial chain construction; while the cost center is more to consider how to reduce costs and improve efficiency. Increase profits with the same market size.
 
-# Business-Defined Dimensions
+# Business Dimension Definition
 
 Because of the different types of business departments, the specific business forms have different dimensions. My personal point of view is to divide the business into two dimensions: vertical and horizontal.
 
