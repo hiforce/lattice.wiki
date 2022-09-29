@@ -33,7 +33,7 @@ Business rules and business assessments are often different or even contradictor
 
 Business rules vary widely across industries. From the perspective of vertical business, it is inconceivable for the auto finance business to reuse the specific business rules of Ele.me.
 
-Even if the requirements of the two industries are the same in terms of a certain business rule, such as offline delivery time, then the more appropriate approach must be: business A configures a payment timeout rule of 10 minutes in its own business space; Business B also configures a business rule with a payment timeout of 10 minutes in its own business space. Rather than reuse the same rules for the two business of A and B. Because, if business rules are reused, business A changes the timeout configuration one day, which will definitely affect business B, which is not what business B does not want to see.
+Even if the requirements of the two industries are the same in terms of a certain business rule, such as offline delivery time, then the more appropriate approach must be: business A configures a payment timeout rule of 10 minutes in its own business space; Business B also configures a business rule with a payment timeout of 10 minutes in its own business space. Rather than reuse the same rules for the two business of A and B. Because, if business rules are reused, business A changes the timeout configuration one day, which will definitely affect business B. This is not what business B wants to see.
 
 > Therefore, the business rules between vertical businesses are isolated from each other.
 
