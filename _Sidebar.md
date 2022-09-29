@@ -10,4 +10,5 @@ Key Features
 * [UseCase Precipitation and Reuse](https://github.com/hiforce/lattice/wiki/UseCase-Precipitation-and-Reuse)
 
 Key Concepts
+* [Business](https://github.com/hiforce/lattice/wiki/Key-Concept---Business)
 * [Ability](https://github.com/hiforce/lattice/wiki/Key-Concept--%E2%80%94%E2%80%94-Ability)
