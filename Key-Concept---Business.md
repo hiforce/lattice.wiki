@@ -26,7 +26,7 @@ Regarding vertical business, it can also be another word, called industry. As th
 Business rules and business assessments are often different or even contradictory between industries, such as:
 
 * Auto finance business: no discount, no payment overtime for orders, but there are pre-authorization confirmation overtime requirements, no logistics, and its own special financial qualification verification mechanism, etc.
-* Ele.me business: It is an offline delivery method, has its own unit price calculation rules, and has its own special requirements for delivery SLA
+* General Taobao business: there is logistics and delivery, and the general delivery time is about 7 days; there are various marketing activities; the payment overtime is generally 1 day; it supports cash on delivery and freight insurance, etc.
 * Hema business: there is no logistics, it is an offline delivery method; there are specific promotions; there is a payment overtime requirement after placing an order; in the delivery performance, there are higher real-time SLA requirements for delivery;
 * ......
 
