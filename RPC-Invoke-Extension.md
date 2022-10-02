@@ -160,3 +160,6 @@ This Builder needs to be made into a SpringBean. It should be noted that Lattice
 # Sample code URL
 
 URL of this sample code: https://github.com/hiforce/lattice-remote-sample
+
+***
+中文版：https://www.ryu.xin/2022/10/01/lattice-rpc-invoke/
