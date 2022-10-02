@@ -16,12 +16,12 @@ With this Quickstart Guide, you will complete:
 <dependency>
       <groupId>org.hiforce.lattice</groupId>
       <artifactId>lattice-model</artifactId>
-      <version>1.0.6</version>
+      <version>1.0.8.3</version>
 </dependency>
 <dependency>
       <groupId>org.hiforce.lattice</groupId>
       <artifactId>lattice-runtime</artifactId>
-      <version>1.0.6</version>
+      <version>1.0.8.3</version>
 </dependency>
 ```
 
@@ -56,7 +56,7 @@ public class OrderLinePriceAbility extends BaseLatticeAbility<OrderLinePriceExt>
     }
 
     public Long getCustomUnitPrice(OrderLine orderLine) {
-        return Optional.ofNullable(reduceExecute(EXT_ORDER_LINE_CUSTOM_UNIT_PRICE,
+        return Optional.ofNullable(reduceExecute(
                         p -> p.getCustomUnitPrice(orderLine),
                         Reducers.firstOf(Objects::nonNull)))
                 .orElse(orderLine.getUnitPrice());
