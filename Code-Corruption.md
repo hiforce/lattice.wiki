@@ -77,4 +77,76 @@ The corruption process of the above code was not formed in a day, it also accumu
 With more and more customized business logic, aspiring programmers began to consider how to introduce design patterns to solve the problem of code corruption. Let’s take the above business customized inventory reduction strategy as an example. Experienced programmers will define an SPI interface for this customization point, as follows:
 
 ```java
+public interface GetCustomInventoryReducePolicySpi {
+
+    boolean filter( ReducePolicySettingReq request );
+
+    ReduceTypeEnum execute( ReducePolicySettingReq request );
+}
 ```
+
+Since there will be multiple implementation classes that implement the SPI interface, in order to accurately execute the correct interface implementation class, the SPI interface will define two methods:
+* filter: used to judge whether the implementation class of the current SPI is in effect according to the current context request parameters
+* execute: When the current SPI implementation class takes effect, the platform will call the execute method of the current SPI instance to obtain a custom inventory reduction strategy
+
+In this way, we can define each if statement in the corrupt code as an SPI implementation class, and the platform is responsible for traversing these SPI implementation classes and finding the first one whose return value is not null. as follows:
+
+```java
+public class VirtualProductReduceInventoryPolicyImpl 
+     implements GetCustomInventoryReducePolicySpi {
+
+    public boolean filter( ReducePolicySettingReq request ){
+        return request.getOrderLine().getProduct().isVirtual();
+    }
+
+    public ReduceTypeEnum execute( ReducePolicySettingReq request ){
+        return ReduceTypeEnum.NO_REDUCATION;
+    }
+}
+
+public class BigSellerAppliancesReduceInventoryPolicyImpl 
+     implements GetCustomInventoryReducePolicySpi {
+
+    public boolean filter( ReducePolicySettingReq request ){
+        return request.getOrderLine().getProduct().hasTag(9527);
+    }
+
+    public ReduceTypeEnum execute( ReducePolicySettingReq request ){
+        OrderLine orderLine = request.getOrderLine();
+        if( orderLine.getProduct().getPrice().getCent() > 500000L ) {
+             return ReduceTypeEnum.AFTER_PAYMENT;
+         }
+         return ReduceTypeEnum.BEFORE_PAYMENT;
+    }
+}
+
+public class InventoryReduceProcessor extends SpiProcessor{
+    private List<GetCustomInventoryReducePolicySpi> reducePolicySpis =
+        Lists.newArrayList(
+            new BigSellerAppliancesReduceInventoryPolicyImpl(),
+            new VirtualProductReduceInventoryPolicyImpl()
+            ......
+        );
+
+    public ReduceTypeEnum getProductInventoryReducePolicy(OrderLine orderLine){
+        return reducePolicySpis.stream().filter( p -> p.filter(request))
+             .map( p-> p.execute(p))
+             .findFirst()
+             .orElse(ReduceTypeEnum.AFTER_PAYMENT);
+    }
+}
+```
+
+After processing this way, the platform's core processing code eliminates a lot of if..else... , everyone rejoices. Facts have also proved that when there are not many implementation classes of an SPI interface, this method is still very effective, and it can indeed greatly improve the scalability of the system. However, there are many industries supported by the e-commerce platform, which will eventually lead to the continuous growth and expansion of the list of SPI implementation class registrations. Subsequently, whenever a requirement involves the logic customization of the inventory reduction strategy, it is necessary to carefully analyze and evaluate how to modify the SPI registration tree. like:
+
+* Do I need to modify the existing SPI implementation, or do I need to register a new SPI instance?
+* For SPI instances that need to be added, in which order should they be registered?
+* How to assess the impact on other SPIs after newly added SPIs or changes to existing SPIs?
+
+
+With the increase of SPI implementation classes, how to add SPI instances without affecting existing implementations has become a huge challenge. Technicians need to read the code carefully to see how the filter method of each registered SPI instance is written to ensure that the effective conditions of the newly added SPI instances are not too large to affect other SPI instances, and the effective conditions cannot be If it is too small, its own SPI instance will never take effect.
+
+
+**Our technicians are very smart, they will use more advanced technology, such as rules engine, remote RPC calls, etc. to write filter methods. At this point, it is almost impossible to read the code to assess when these SPI instances will take effect.**
+
+In a complex business system, there are nearly a thousand interface definitions for SPIs like this, **and dozens of implementation classes are registered on each SPI interface**. The SPI implementation class registered in this way, whether it is registered explicitly or dynamically registered by the configuration file, will find and execute the matched SPI implementation class in a traversal manner during runtime. This mechanism leads to a huge coupling between different businesses and businesses. Any addition or modification of SPI will have huge uncertainty on whether it will affect other businesses. As the scale of the business continues to grow, this SPI registration and management mechanism begins to fail and becomes a key obstacle to the rapid iteration and development of the business.
