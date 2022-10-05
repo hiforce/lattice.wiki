@@ -15,4 +15,4 @@ Key Concepts
 * [Ability](https://github.com/hiforce/lattice/wiki/Key-Concept--%E2%80%94%E2%80%94-Ability)
 
 Stories
-* [The evolution of a code corruption](https://github.com/hiforce/lattice/wiki/Code-Corruption)
+* [Code corruption](https://github.com/hiforce/lattice/wiki/Code-Corruption)
