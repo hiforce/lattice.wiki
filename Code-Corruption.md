@@ -150,3 +150,7 @@ With the increase of SPI implementation classes, how to add SPI instances withou
 **Our technicians are very smart, they will use more advanced technology, such as rules engine, remote RPC calls, etc. to write filter methods. At this point, it is almost impossible to read the code to assess when these SPI instances will take effect.**
 
 In a complex business system, there are nearly a thousand interface definitions for SPIs like this, **and dozens of implementation classes are registered on each SPI interface**. The SPI implementation class registered in this way, whether it is registered explicitly or dynamically registered by the configuration file, will find and execute the matched SPI implementation class in a traversal manner during runtime. This mechanism leads to a huge coupling between different businesses and businesses. Any addition or modification of SPI will have huge uncertainty on whether it will affect other businesses. As the scale of the business continues to grow, this SPI registration and management mechanism begins to fail and becomes a key obstacle to the rapid iteration and development of the business.
+
+
+***
+中文版：https://www.ryu.xin/2021/07/20/bad-code/
