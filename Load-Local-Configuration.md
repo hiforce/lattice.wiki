@@ -15,17 +15,17 @@ With this sample, you will learn:
 <dependency>
       <groupId>org.hiforce.lattice</groupId>
       <artifactId>lattice-model</artifactId>
-      <version>1.0.5</version>
+      <version>1.0.11.2</version>
 </dependency>
 <dependency>
       <groupId>org.hiforce.lattice</groupId>
       <artifactId>lattice-runtime</artifactId>
-      <version>1.0.8.3</version>
+      <version>1.0.11.2</version>
 </dependency>
 <dependency>
       <groupId>org.hiforce.lattice</groupId>
       <artifactId>lattice-load-config-res</artifactId>
-      <version>1.0.8.3</version>
+      <version>1.0.11.2</version>
 </dependency>
 ```
 
