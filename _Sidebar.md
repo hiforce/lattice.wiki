@@ -9,6 +9,7 @@ Key Features
 * [Reduce Strategy](https://github.com/hiforce/lattice/wiki/Reduce-Strategy)
 * [UseCase Precipitation and Reuse](https://github.com/hiforce/lattice/wiki/UseCase-Precipitation-and-Reuse)
 * [RPC Invoke Extension](https://github.com/hiforce/lattice/wiki/RPC-Invoke-Extension)
+* [Dynamic Loading](https://github.com/hiforce/lattice/wiki/Dynamic-Loading)
 
 Key Concepts
 * [Business](https://github.com/hiforce/lattice/wiki/Key-Concept---Business)
