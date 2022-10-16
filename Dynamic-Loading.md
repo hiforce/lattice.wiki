@@ -1,6 +1,7 @@
 The dynamic loading mechanism of the business package can download and install the application plug-ins in the cloud market into the current container in some scenarios. Cloud market example:
 
 ![](https://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221016-135432.png)
+![](http://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221016-135432-1.png)
 
 
 This example mainly demonstrates how to dynamically load a business package based on Lattice, but does not include the construction of the cloud market itself.
