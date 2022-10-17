@@ -47,11 +47,11 @@ lattice.plugin.dirs=/Users/rocky/code/plugins
 
 Then we start the Starter org.hiforce.lattice.dynamic.LatticeDynamicStarter. In your browser, open http://localhost:8080/business/install/1 and you will see the following input:
 
-![](http://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221011-110958.png)
+![](http://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221017-105338.png)
 
 Next, we continue to enter http://localhost:8080/business/install/2 , we can see the following results:
 
-![](http://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221011-110714.png)
+![](http://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221017-105348.png)
 
 It can be seen that the dynamic loading of the business package has been replaced with a new version. The corresponding Controller code is as follows:
 
