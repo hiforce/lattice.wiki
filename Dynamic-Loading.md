@@ -33,7 +33,7 @@ With this sample, you can learn:
 <dependency>
     <groupId>org.hiforce.lattice</groupId>
     <artifactId>lattice-dynamic-loading</artifactId>
-    <version>1.0.11.2</version>
+    <version>1.0.12</version>
 </dependency>
 ```
 
