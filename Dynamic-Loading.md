@@ -2,11 +2,12 @@ The dynamic loading mechanism of the business package can download and install t
 
 ![](http://www.ryu.xin/wp-content/uploads/2022/10/Jietu20221016-135432-1.png)
 
+# What you’ll learn
 
 This example mainly demonstrates how to dynamically load a business package based on Lattice, but does not include the construction of the cloud market itself.
 
-With this Quickstart Guide, you will complete:
-1. Definition of an extension point
+With this sample, you can learn:
+1. Dynamic loading example of business plug-in package
 2. The extension mechanism of custom ClassLoader
 
 # What you’ll need
