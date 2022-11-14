@@ -18,3 +18,4 @@ Key Concepts
 Stories
 * [Code corruption](https://github.com/hiforce/lattice/wiki/Code-Corruption)
 * [Challenges of business agile](https://github.com/hiforce/lattice/wiki/Challenges-of-Business-Agile)
+* [Clean Architecture Practices](https://github.com/hiforce/lattice/wiki/Clean-Architecture-Practices)
