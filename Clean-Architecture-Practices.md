@@ -172,3 +172,8 @@ public class BusinessAPreSaleExt extends BlankPreSaleTradeExt {
 ## Summary
 
 The clean structure is a structure that the author has experienced in various large-scale engineering projects, and has indeed gained a lot of insight and experience in actual combat. Based on the Lattice framework, it can manage business extension points well and accumulate business assets. I hope this article can be helpful to programmers and architects.
+
+
+***
+
+中文版：https://www.ryu.xin/2022/11/05/lattice-clean-arch-practice/
