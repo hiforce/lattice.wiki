@@ -19,9 +19,3 @@ Stories
 * [Code corruption](https://github.com/hiforce/lattice/wiki/Code-Corruption)
 * [Challenges of business agile](https://github.com/hiforce/lattice/wiki/Challenges-of-Business-Agile)
 * [Clean Architecture Practices](https://github.com/hiforce/lattice/wiki/Clean-Architecture-Practices)
-
-
-------------
-Answer group in DingTalk （https://www.dingtalk.com/）
-
-![](http://www.ryu.xin/wp-content/uploads/2022/12/20221201-160802.jpeg)
