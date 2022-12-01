@@ -24,3 +24,7 @@ The main ideas of Lattice's architecture design are:
 * [Ability](https://github.com/hiforce/lattice/wiki/Key-Concept--%E2%80%94%E2%80%94-Ability)
 
 
+------------
+Answer group in DingTalk （https://www.dingtalk.com/）
+
+![](http://www.ryu.xin/wp-content/uploads/2022/12/20221201-160802.jpeg)
